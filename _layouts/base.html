@@ -10,11 +10,21 @@
   {% if site.keywords %}<meta name="keywords" content="{{ site.keywords }}">{% endif %}
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
   {% if page.usemathjax %}
-  <script>window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };</script>
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] } };</script>
   <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
   {% endif %}
 </head>
@@ -26,6 +36,7 @@
         {%- for link in site.navbar-links -%}
           <a href="{{ link[1] | prepend: '/' | relative_url }}">{{ link[0] }}</a>
         {%- endfor -%}
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" hidden>Dark</button>
       </nav>
     </div>
   </header>
@@ -46,5 +57,24 @@
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </div>
   </footer>
+  <script>
+    (function () {
+      var btn = document.querySelector('.theme-toggle');
+      if (!btn) return;
+      var root = document.documentElement;
+      var media = window.matchMedia('(prefers-color-scheme: dark)');
+      function current() { return root.getAttribute('data-theme') || (media.matches ? 'dark' : 'light'); }
+      function label() { btn.textContent = current() === 'dark' ? 'Light' : 'Dark'; btn.title = 'Switch to ' + btn.textContent.toLowerCase() + ' mode'; }
+      btn.addEventListener('click', function () {
+        var next = current() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        label();
+      });
+      if (media.addEventListener) media.addEventListener('change', label);
+      label();
+      btn.hidden = false;
+    })();
+  </script>
 </body>
 </html>
