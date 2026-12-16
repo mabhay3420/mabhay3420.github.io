@@ -5,7 +5,7 @@ subtitle: A bit more about me
 usemathjax: true
 ---
 
-I'm Abhay, a compiler engineer. Most of my work sits where ML meets systems: taking kernels written
+I'm Abhay, a compiler engineer, now a Member of Technical Staff at Emulated. Most of my work so far sits where ML meets systems: taking kernels written
 in high-level languages like Triton and turning them into fast code for real hardware. I like work that needs
 both a careful model of the machine and a careful model of the program.
 
