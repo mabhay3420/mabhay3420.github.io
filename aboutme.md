@@ -1,36 +1,43 @@
 ---
 layout: page
-title: ABHAY MISHRA
-subtitle: JUNIOR UNDERGRAD @CSE IIT KANPUR, INDIA
-cover-img: "https://source.unsplash.com/collection/4390214/1920x1080"
+title: About
+subtitle: A bit more about me
 usemathjax: true
 ---
 
-### I am Familiar with
+I'm Abhay, a compiler engineer. Most of my work sits where ML meets systems: taking kernels written
+in high-level languages like Triton and turning them into fast code for real hardware. I like work that needs
+both a careful model of the machine and a careful model of the program.
 
-- General Programming Solving : Fundamental Data Structures and Algorithms : C/C++, Python
-- Systems: OS (Linux and Shell utilities), Compilers(LLVM)
-- Machine/Deep Learning : Python : Tensorflow, PyTorch
-- WebDev : ( Front-end) : Can get things done by a bit of googling
-- WebDev : ( Back-end ) : go, sql
-- <a href="https://raw.githubusercontent.com/mabhay3420/resume/main/resume_190017_abhaymishra_master.pdf" target="_blank">RESUME</a>
+For my work history, projects and talks, see the [home page](../) and [projects](../project).
 
-### My Personal Interests include
+## Skills
 
-- Books : Non-Fiction > Fiction.
-- Astrophysics and Nuclear Physics : Childish fascination
-- Mathematics : Purest pleasure
-- Cinema & Music : I am no exception
-- Table Tenis : Suits to my physique.
+- **Proficient:** C/C++, Python, React
+- **Compilers and systems:** LLVM, MLIR, Triton, Linux, debuggers, Valgrind
+- **Machine learning:** PyTorch, TensorFlow, NumPy, Pandas
+- **Also used:** Go, Haskell, Java, SQLite, AWS, Git, Bash, LaTeX
+
+## Teaching and mentoring
+
+- **Project mentor, Deep Into CNN** (Programming Club, IIT Kanpur, 2021): taught CNN fundamentals to 22 students,
+  ran two hackathons and mentored implementations of AlexNet, VGG, ResNet, Inception and Xception.
+- **Student guide** (Counselling Service, IIT Kanpur, 2020–21): mentored five first-year students.
+- At BlazeAI I led hiring and onboarding, brought on three engineers and mentored an intern.
+
+## Outside work
+
+- Books: non-fiction over fiction
+- Astrophysics and nuclear physics: a childhood fascination
+- Mathematics: the purest pleasure
+- Cinema and music
+- Table tennis
 - Records:
-  - <a href="../FILES/books_completed.html" target="_blank">books completed</a>
-  - <a href="../FILES/books_to_read.html" target="_blank">books to read</a>
-  - <a href="../FILES/movies_by_stars.html" target="_blank">movies watched</a>
-  - <a href="../FILES/movies_to_watch.html" target="_blank">movies to watch</a>
+  [books completed](../FILES/books_completed.html),
+  [books to read](../FILES/books_to_read.html),
+  [movies watched](../FILES/movies_by_stars.html),
+  [movies to watch](../FILES/movies_to_watch.html)
 
-
-This is what motivates me to study science in general :
+What motivates me to study science in general:
 
 > "Learn How World Operates. For that Use the knowledge Already gained by Humankind, And Work towards expanding it."
-
-#### TL;DR : Interested in A lot of things, Expert in a few

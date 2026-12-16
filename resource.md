@@ -2,7 +2,6 @@
 layout: page
 title: Resources
 subtitle: Internet ~~ Chamber of Secrets
-cover-img: "https://source.unsplash.com/collection/1961290/1920x1080"
 ---
 
 ## Deep Learning

@@ -1,7 +1,111 @@
 ---
-layout: home
-title: INVICTUS
-subtitle: Blessed is the man who expects nothing, for he shall never be disappointed.<br>-Dalai Lama
-cover-img: "https://source.unsplash.com/collection/2322477/1920x1080"
+layout: default
+title: Abhay Mishra
+description: Abhay Mishra is a compiler engineer working on ML compilers, LLVM/MLIR toolchains and performance engineering.
 ---
-<!-- Find A way to Somehow change these quotes regularly. -->
+<section class="intro">
+  <h1>Abhay Mishra</h1>
+  <p class="role">Senior Engineer, AI Compilers · Qualcomm</p>
+  <div class="links">
+    <a href="mailto:{{ site.social-network-links.email }}">Email</a>
+    <a href="https://github.com/{{ site.social-network-links.github }}">GitHub</a>
+    <a href="{{ '/project' | relative_url }}">Projects</a>
+    <a href="{{ '/blog' | relative_url }}">Blog</a>
+  </div>
+
+  <p>
+    I am a performance-focused systems software engineer working on C++, compiler and toolchain workflows,
+    profiling and parallel code generation. At Qualcomm I work on integrating Triton into the Hexagon compiler
+    and on the Hexagon/MLIR toolchain, lowering ML kernels to fast, parallel C++ for real hardware.
+  </p>
+  <p>
+    Before that I was a founding engineer at BlazeAI, where I built and ran a B2B automation platform,
+    and an intern at Flipkart. I studied Computer Science and Engineering at IIT Kanpur, where I implemented
+    HPSSA construction in LLVM and presented it at the LLVM-CGO Performance Workshop.
+  </p>
+</section>
+
+<h2>Interests</h2>
+<ul>
+  <li>ML compilers: Triton, MLIR and code generation for accelerators</li>
+  <li>Compiler infrastructure: LLVM passes, SSA forms, profiling-guided analysis</li>
+  <li>Performance engineering: memory footprint, cache locality, kernel fusion, parallel runtimes</li>
+</ul>
+
+<h2>Experience</h2>
+<ul class="cv">
+  <li>
+    <div class="head"><span class="org">Qualcomm</span><span class="when">2024 – present</span></div>
+    <div class="what">Senior Engineer, AI Compilers</div>
+    <ul>
+      <li>Integrated Triton kernels into Hexagon compilation by lowering to performant C++ SPMD and threading runtimes.</li>
+      <li>Reduced compiler peak memory with memory-mapped files and improved stability on large models, using Valgrind heap profiling to find allocation hotspots.</li>
+      <li>Built bring-up and debug utilities (binary inspection, tooling glue) for new targets and CI regressions.</li>
+    </ul>
+  </li>
+  <li>
+    <div class="head"><span class="org">BlazeAI</span><span class="when">2022 – 2024</span></div>
+    <div class="what">Founding Engineer</div>
+    <ul>
+      <li>Built a B2B social automation platform end to end, scaling to 150+ enterprise clients and $500k ARR.</li>
+      <li>Shipped workflows handling 200K+ daily operations at 99.9% uptime, and cut $40K/month in API costs.</li>
+      <li>Owned full-stack and infrastructure (React, GraphQL, Django, AWS) and led hiring and onboarding.</li>
+    </ul>
+  </li>
+  <li>
+    <div class="head"><span class="org">Flipkart</span><span class="when">Summer 2022</span></div>
+    <div class="what">SDE Intern (pre-placement offer)</div>
+    <ul>
+      <li>Built an NLP pipeline (Sentence-BERT, hierarchical clustering) to tag and group customer issues.</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Selected projects</h2>
+<ul class="cv">
+  <li>
+    <span class="org">HPSSA construction in LLVM</span><br>
+    An LLVM pass that builds Hot Path SSA over IR and CFG, validated with a Ball–Larus path profiler.
+    Best Software Award, IIT Kanpur.
+    <a href="https://github.com/HPSSA-LLVM/HPSSA-LLVM">code</a> ·
+    <a href="{{ '/FILES/HPSSA_REPORT.pdf' | relative_url }}">report</a> ·
+    <a href="{{ '/FILES/HPSSA_LLVM_CGO.pdf' | relative_url }}">talk</a>
+  </li>
+  <li>
+    <span class="org">Transformer in C++</span><br>
+    Attention, FFN and layernorm in modern C++, optimized with micro-benchmarks for fusion, layout and cache locality.
+    <a href="https://github.com/mabhay3420/transformer">code</a>
+  </li>
+  <li>
+    <span class="org">State machine compiler</span><br>
+    A small language for state machines, compiled to Rust and lowered to LLVM IR.
+    <a href="https://github.com/mabhay3420/state_machine_compile_rust">code</a> ·
+    <a href="{{ '/blog' | relative_url }}">blog series</a>
+  </li>
+</ul>
+<p class="more"><a href="{{ '/project' | relative_url }}">All projects &rarr;</a></p>
+
+<h2>Talks</h2>
+<ul>
+  <li>
+    <em>HPSSA construction in LLVM</em>, LLVM-CGO Performance Workshop, April 2022.
+    <a href="https://llvm.org/devmtg/2022-04-03/#hot-path">event</a> ·
+    <a href="{{ '/FILES/HPSSA_LLVM_CGO.pdf' | relative_url }}">slides</a>
+  </li>
+</ul>
+
+<h2>Education</h2>
+<ul class="cv">
+  <li>
+    <div class="head"><span class="org">Indian Institute of Technology, Kanpur</span><span class="when">2019 – 2023</span></div>
+    <div class="what">B.Tech, Computer Science and Engineering</div>
+    <ul>
+      <li>Academic Excellence Award, Best Software Award and Proficiency Medal.</li>
+      <li>All India Rank 387 in JEE Advanced 2019; All India Rank 531 in KVPY 2018.</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Recent writing</h2>
+{% include post-list.html limit=5 %}
+<p class="more"><a href="{{ '/blog' | relative_url }}">All posts &rarr;</a></p>
