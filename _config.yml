@@ -6,17 +6,18 @@
 # --- Required options --- #
 
 # Name of website
-title: Abhay's Blog
+title: Abhay Mishra
 
 # Your name to show in the footer
-author: Abhay mishra
+author: Abhay Mishra
+description: "Abhay Mishra, compiler engineer working on ML compilers, LLVM/MLIR and performance engineering."
 
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  Home: "."
-  About Me: "aboutme"
+  About: "aboutme"
   Projects: "project"
+  Blog: "blog"
   Resources: "resource"
 
 # --- Logo --- #
@@ -90,7 +91,7 @@ feed_show_excerpt: false
 feed_show_tags: false
 
 # The keywords to associate with your website, for SEO purposes
-keywords: "deep-learning,Machine Learning, Web Developement, Tech Blog, Compilers"
+keywords: "Compilers, LLVM, MLIR, Triton, ML Compilers, Performance Engineering, C++, Systems, Machine Learning"
 
 # --- Colours / background image --- #
 
@@ -191,7 +192,6 @@ timezone: "Asia/Kolkata"
 markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title/
-paginate: 5
 
 kramdown:
   input: GFM

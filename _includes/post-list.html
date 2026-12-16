@@ -1,0 +1,11 @@
+{% assign date_format = include.date_format | default: "%b %Y" %}
+{% assign posts = site.posts %}
+{% if include.limit %}{% assign posts = site.posts | slice: 0, include.limit %}{% endif %}
+<ul class="post-list">
+  {% for post in posts %}
+  <li>
+    <span class="date">{{ post.date | date: date_format }}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
